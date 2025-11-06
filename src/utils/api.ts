@@ -1,4 +1,4 @@
-const API_BASE_URL = "http://localhost:8000";
+const API_BASE_URL = import.meta.env.VITE_BASE_URL
 
 export const fetchAPI = async <T>(endpoint: string): Promise<T> => {
   const res = await fetch(`${API_BASE_URL}${endpoint}`);

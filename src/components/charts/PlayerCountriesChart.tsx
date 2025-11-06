@@ -33,7 +33,7 @@ const PlayerCountriesChart: React.FC<Props> = ({ data }) => (
           outerRadius={100}
           label={(entry) => entry.country as any}
         >
-          {data.map((entry, index) => (
+          {data.map((_entry, index) => (
             <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
           ))}
         </Pie>
