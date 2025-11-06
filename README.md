@@ -1,30 +1,35 @@
-# React + TypeScript + Vite
+# 🏀 NBA Analytics Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, interactive **NBA analytics dashboard** built with **React + TypeScript + Tailwind CSS + Recharts**.  
+It visualizes team and player performance, draft statistics, and attendance data using a clean, responsive UI.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- 📊 **Overview Tab** – Key stats, top scorers, player countries, and attendance charts
+- 🧩 **Teams Tab** – Team performance trends and win rates
+- 👤 **Players Tab** – Country distribution and scoring leaders
+- 🏆 **Draft Tab** – Draft pick distribution by round
+- 🌈 Beautiful design powered by Tailwind CSS
+- ⚡ Optimized API data fetching and modular components
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+---
 
-- Configure the top-level `parserOptions` property like this:
+## 🛠️ Tech Stack
 
-```js
-export default {
-  // other rules...
-  parserOptions: {
-    ecmaVersion: 'latest',
-    sourceType: 'module',
-    project: ['./tsconfig.json', './tsconfig.node.json'],
-    tsconfigRootDir: __dirname,
-  },
-}
+- **React** + **TypeScript**
+- **Tailwind CSS**
+- **Recharts** (data visualization)
+- **Lucide Icons**
+- **Vite** or **CRA** (compatible)
+- **Fast api** (backend expected at `http://localhost:8000`)
+
+---
+
+## 📦 Installation
+
+```bash
+# Install dependencies
+npm install
 ```
-
-- Replace `plugin:@typescript-eslint/recommended` to `plugin:@typescript-eslint/recommended-type-checked` or `plugin:@typescript-eslint/strict-type-checked`
-- Optionally add `plugin:@typescript-eslint/stylistic-type-checked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and add `plugin:react/recommended` & `plugin:react/jsx-runtime` to the `extends` list
