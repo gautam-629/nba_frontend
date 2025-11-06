@@ -25,13 +25,13 @@ const PlayerCountriesChart: React.FC<Props> = ({ data }) => (
     <ResponsiveContainer width="100%" height={300}>
       <PieChart>
         <Pie
-          data={data}
+          data={data as any}
           dataKey="player_count"
           nameKey="country"
           cx="50%"
           cy="50%"
           outerRadius={100}
-          label={(entry) => entry.country}
+          label={(entry) => entry.country as any}
         >
           {data.map((entry, index) => (
             <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
